@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seni - PikSeni</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white bg-opacity-75 backdrop-blur">
+        <div class="container-fluid px-4 px-lg-5">
+            <a class="navbar-brand logo-text" href="index.html">PikSeni</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="seni.html">Seni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="budaya.html">Budaya</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="hero-section position-relative" style="background-image: url('images/indigo.png');">
+        <div class="hero-overlay"></div>
+        <div class="container-fluid px-4 px-lg-5 h-100 d-flex align-items-center position-relative z-1">
+            <div class="row w-100">
+                <div class="col-lg-8 text-white">
+                    <p class="text-uppercase tracking-wide small-text mb-2 text-light-brown fw-semibold">Eksplorasi Estetika</p>
+                    <h1 class="display-3 fw-normal mb-4 font-playfair">Seni Tradisional & Modern</h1>
+                    <p class="lead font-outfit fw-light fs-6 text-white-50">Menelusuri jejak kreativitas dari kanvas alam hingga mahakarya kontemporer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-5 bg-light-cream">
+        <div class="container px-4 px-lg-5 py-5">
+            <div class="row g-5 align-items-center mb-5">
+                <div class="col-lg-6">
+                    <h2 class="display-5 font-playfair mb-4">Esensi Seni</h2>
+                    <p class="font-outfit text-muted lh-lg mb-4">Seni adalah perwujudan jiwa yang dituangkan melalui medium fisik maupun abstrak. Fokus utama dari seni meliputi:</p>
+                    <ul class="list-unstyled font-outfit">
+                        <li class="mb-3 d-flex align-items-center gap-3">
+                            <span class="bg-brown p-1 rounded-circle" style="width: 8px; height: 8px;"></span>
+                            <strong>Ekspresi:</strong> Penyaluran emosi dan gagasan terdalam.
+                        </li>
+                        <li class="mb-3 d-flex align-items-center gap-3">
+                            <span class="bg-brown p-1 rounded-circle" style="width: 8px; height: 8px;"></span>
+                            <strong>Kreativitas:</strong> Kemampuan menciptakan sesuatu yang baru dan unik.
+                        </li>
+                        <li class="mb-3 d-flex align-items-center gap-3">
+                            <span class="bg-brown p-1 rounded-circle" style="width: 8px; height: 8px;"></span>
+                            <strong>Estetika:</strong> Pencarian nilai keindahan yang menyentuh panca indera.
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/sculpture.png" alt="Esensi Seni" class="img-fluid shadow-sm">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-5 bg-lighter-cream">
+        <div class="container px-4 px-lg-5 py-5">
+            <h2 class="display-5 font-playfair mb-5 text-center">Galeri Seni</h2>
+            <div class="row g-4">
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="exhibition-card bg-white p-3 border-0 h-100 d-flex flex-column rounded-0">
+                        <img src="images/indigo.png" alt="Seni Batik" class="img-fluid mb-4 w-100 object-fit-cover lightbox-trigger" data-bs-toggle="modal" data-bs-target="#lightboxSeniBatik" style="height: 250px;">
+                        <h3 class="h4 font-playfair mb-3">Seni Batik</h3>
+                        <p class="font-outfit text-muted fw-light mb-4 text-sm lh-lg">Karya seni lukis kain tradisional menggunakan malam dan pewarna alami nusantara.</p>
+                        <div class="border-top pt-3 mt-auto">
+                            <a href="#" class="text-decoration-none text-uppercase small-text text-brown font-outfit tracking-wide fw-semibold hover-effect" data-bs-toggle="modal" data-bs-target="#lightboxSeniBatik">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="exhibition-card bg-white p-3 border-0 h-100 d-flex flex-column rounded-0">
+                        <img src="images/weaver.png" alt="Seni Tenun" class="img-fluid mb-4 w-100 object-fit-cover lightbox-trigger" data-bs-toggle="modal" data-bs-target="#lightboxSeniTenun" style="height: 250px;">
+                        <h3 class="h4 font-playfair mb-3">Seni Tenun</h3>
+                        <p class="font-outfit text-muted fw-light mb-4 text-sm lh-lg">Proses menenun tradisional menggunakan alat tenun bukan mesin (ATBM) untuk menghasilkan motif kain yang indah.</p>
+                        <div class="border-top pt-3 mt-auto">
+                            <a href="#" class="text-decoration-none text-uppercase small-text text-brown font-outfit tracking-wide fw-semibold hover-effect" data-bs-toggle="modal" data-bs-target="#lightboxSeniTenun">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="exhibition-card bg-white p-3 border-0 h-100 d-flex flex-column rounded-0">
+                        <img src="images/woven.png" alt="Kriya Tekstil" class="img-fluid mb-4 w-100 object-fit-cover lightbox-trigger" data-bs-toggle="modal" data-bs-target="#lightboxSeniTekstil" style="height: 250px;">
+                        <h3 class="h4 font-playfair mb-3">Kriya Tekstil</h3>
+                        <p class="font-outfit text-muted fw-light mb-4 text-sm lh-lg">Kain tradisional Indonesia yang kaya akan motif, warna alami, dan nilai filosofis mendalam.</p>
+                        <div class="border-top pt-3 mt-auto">
+                            <a href="#" class="text-decoration-none text-uppercase small-text text-brown font-outfit tracking-wide fw-semibold hover-effect" data-bs-toggle="modal" data-bs-target="#lightboxSeniTekstil">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="exhibition-card bg-white p-3 border-0 h-100 d-flex flex-column rounded-0">
+                        <img src="images/topeng_bali.png" alt="Teater" class="img-fluid mb-4 w-100 object-fit-cover lightbox-trigger" data-bs-toggle="modal" data-bs-target="#lightboxSeniTeater" style="height: 250px;">
+                        <h3 class="h4 font-playfair mb-3">Teater</h3>
+                        <p class="font-outfit text-muted fw-light mb-4 text-sm lh-lg">Pertunjukan panggung yang memadukan sastra, seni peran, dan tata panggung.</p>
+                        <div class="border-top pt-3 mt-auto">
+                            <a href="#" class="text-decoration-none text-uppercase small-text text-brown font-outfit tracking-wide fw-semibold hover-effect" data-bs-toggle="modal" data-bs-target="#lightboxSeniTeater">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="exhibition-card bg-white p-3 border-0 h-100 d-flex flex-column rounded-0">
+                        <img src="images/sculpture.png" alt="Patung" class="img-fluid mb-4 w-100 object-fit-cover lightbox-trigger" data-bs-toggle="modal" data-bs-target="#lightboxSeniPatung" style="height: 250px;">
+                        <h3 class="h4 font-playfair mb-3">Patung</h3>
+                        <p class="font-outfit text-muted fw-light mb-4 text-sm lh-lg">Karya tiga dimensi yang mengeksplorasi volume dan tekstur material alam.</p>
+                        <div class="border-top pt-3 mt-auto">
+                            <a href="#" class="text-decoration-none text-uppercase small-text text-brown font-outfit tracking-wide fw-semibold hover-effect" data-bs-toggle="modal" data-bs-target="#lightboxSeniPatung">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="bg-footer-gray py-5 border-top border-light">
+        <div class="container-fluid px-4 px-lg-5 pt-lg-3">
+            <div class="row gx-5 gy-4">
+                <div class="col-lg-4">
+                    <h4 class="font-playfair fs-4 mb-3 text-dark">PikSeni</h4>
+                    <p class="font-outfit text-muted small pe-lg-5">© 2026 PikSeni. Melestarikan untaian sejarah kita bersama.</p>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="text-uppercase small-text tracking-wide mb-3 font-outfit fw-semibold text-dark">Jelajahi</h5>
+                    <ul class="list-unstyled font-outfit small">
+                        <li class="mb-3"><a href="#" class="text-decoration-none text-muted hover-effect-text">Arsip</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted hover-effect-text">Portal Kontributor</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="text-uppercase small-text tracking-wide mb-3 font-outfit fw-semibold text-dark">Legal</h5>
+                    <ul class="list-unstyled font-outfit small">
+                        <li class="mb-3"><a href="#" class="text-decoration-none text-muted hover-effect-text">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted hover-effect-text">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4 d-flex justify-content-lg-end align-items-start gap-4 pt-2">
+                    <a href="#" class="text-muted hover-effect-text"><i class="bi bi-globe fs-5"></i></a>
+                    <a href="#" class="text-muted hover-effect-text"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-muted hover-effect-text"><i class="bi bi-share fs-5"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    
+    <div class="modal fade info-bootstrap-modal" id="lightboxSeniBatik" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-0 bg-white">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0 px-4 pb-4">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <img src="images/indigo.png" class="img-fluid w-100 object-fit-cover lightbox-trigger" style="height: 300px;" alt="Seni Batik">
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-center">
+                            <span class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Galeri Seni</span>
+                            <h3 class="h3 font-playfair mb-3">Seni Batik</h3>
+                            <p class="font-outfit text-muted fw-light text-sm lh-lg mb-0">
+                                Seni batik adalah warisan budaya takbenda Indonesia yang diakui dunia. Koleksi ini menonjolkan proses pembatikan tradisional menggunakan malam (lilin) panas dan canting, dengan fokus pada pewarnaan alami bernilai tinggi seperti warna biru dari daun tanaman Indigofera. Setiap motif batik mengandung doa, status sosial, dan filosofi mendalam dari pembuatnya.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade info-bootstrap-modal" id="lightboxSeniTenun" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-0 bg-white">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0 px-4 pb-4">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <img src="images/weaver.png" class="img-fluid w-100 object-fit-cover lightbox-trigger" style="height: 300px;" alt="Seni Tenun">
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-center">
+                            <span class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Galeri Seni</span>
+                            <h3 class="h3 font-playfair mb-3">Seni Tenun</h3>
+                            <p class="font-outfit text-muted fw-light text-sm lh-lg mb-0">
+                                Seni tenun adalah salah satu warisan kriya tekstil tertua di Indonesia. Menggunakan alat tenun bukan mesin (ATBM), para perajin menyatukan helai demi helai benang dengan ketelitian tingkat tinggi untuk membentuk motif dan pola geometris khas daerah masing-masing. Setiap tenunan merefleksikan identitas sosial, adat istiadat, dan kosmologi masyarakat pembuatnya.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade info-bootstrap-modal" id="lightboxSeniTekstil" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-0 bg-white">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0 px-4 pb-4">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <img src="images/woven.png" class="img-fluid w-100 object-fit-cover lightbox-trigger" style="height: 300px;" alt="Kriya Tekstil">
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-center">
+                            <span class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Galeri Seni</span>
+                            <h3 class="h3 font-playfair mb-3">Kriya Tekstil</h3>
+                            <p class="font-outfit text-muted fw-light text-sm lh-lg mb-0">
+                                Kriya tekstil nusantara mencakup beraneka ragam kain tradisional seperti tenun ikat, songket, dan batik. Koleksi kami menampilkan keindahan serat alami, eksplorasi pewarna organik (seperti daun indigo dan kulit kayu), serta motif kuno yang diwariskan secara turun-temurun. Setiap lembar kain menceritakan filosofi kehidupan, status adat, serta keterampilan bernilai tinggi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade info-bootstrap-modal" id="lightboxSeniTeater" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-0 bg-white">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0 px-4 pb-4">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <img src="images/topeng_bali.png" class="img-fluid w-100 object-fit-cover lightbox-trigger" style="height: 300px;" alt="Teater">
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-center">
+                            <span class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Galeri Seni</span>
+                            <h3 class="h3 font-playfair mb-3">Teater</h3>
+                            <p class="font-outfit text-muted fw-light text-sm lh-lg mb-0">
+                                Seni peran tradisional dan modern bersatu dalam panggung teater kami. Menghidupkan kembali kisah epik Ramayana, legenda rakyat, hingga kritik sosial kontemporer. Melalui dialog yang kuat, tata panggung yang megah, serta ekspresi karakter yang mendalam, teater menjadi cermin refleksi kehidupan masyarakat sekaligus sarana pelestarian tradisi lisan yang sarat pesan moral.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade info-bootstrap-modal" id="lightboxSeniPatung" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-0 bg-white">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0 px-4 pb-4">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <img src="images/sculpture.png" class="img-fluid w-100 object-fit-cover lightbox-trigger" style="height: 300px;" alt="Patung">
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-center">
+                            <span class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Galeri Seni</span>
+                            <h3 class="h3 font-playfair mb-3">Patung</h3>
+                            <p class="font-outfit text-muted fw-light text-sm lh-lg mb-0">
+                                Koleksi seni tiga dimensi yang mengeksplorasi volume, ruang, dan tekstur. Patung-patung ini dipahat dengan sangat teliti menggunakan material alami pilihan seperti kayu jati kuno, batu andesit, dan logam perunggu. Setiap pahatan merefleksikan harmoni bentuk, ekspresi detail yang dramatis, serta filosofi mendalam tentang hubungan manusia dengan alam semesta.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PikSeni - Kebudayaan dan Seni</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white bg-opacity-75 backdrop-blur">
+        <div class="container-fluid px-4 px-lg-5">
+            <a class="navbar-brand logo-text" href="#">PikSeni</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="seni.html">Seni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="budaya.html">Budaya</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="hero-section position-relative" style="background-image: url('images/hero.png'); height: 100vh;">
+        <div class="hero-overlay"></div>
+        <div class="container-fluid px-4 px-lg-5 h-100 d-flex align-items-center position-relative z-1">
+            <div class="row w-100">
+                <div class="col-lg-6 col-md-8 text-white">
+                    <p class="text-uppercase tracking-wide small-text mb-2 text-light-brown fw-semibold">Melestarikan Jiwa Jawa</p>
+                    <h1 class="display-3 fw-normal mb-4 font-playfair">Untaian Sejarah, Jantung Warisan.</h1>
+                    <p class="lead mb-5 font-outfit fw-light fs-6 pe-lg-5 text-white-50">Sebuah perlindungan digital yang didedikasikan untuk pelestarian dan promosi ketelitian keahlian tangan Indonesia. Dari detak ritmis alat tenun hingga goresan presisi canting batik.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    
+    <section class="py-0 bg-light-cream overflow-hidden">
+        <div class="container-fluid px-0">
+             <div class="row g-0 align-items-center">
+                 <div class="col-lg-6 px-4 px-lg-5 py-5 py-lg-0 order-2 order-lg-1">
+                     <div class="pe-lg-5 ms-lg-auto py-5" style="max-width: 550px;">
+                        <p class="text-uppercase small-text tracking-wide text-brown mb-3 font-outfit fw-semibold">Arsip Hidup</p>
+                        <h2 class="display-4 font-playfair mb-4">Nyanyian Alat Tenun</h2>
+                        <p class="fst-italic text-muted font-playfair fs-5 mb-4 pe-md-4">"Di setiap benang Tenun Ikat Sumba, ada sebuah doa. Di setiap pola baru, sebuah garis keturunan. Kami tidak hanya menenun kain, kami menenun waktu."</p>
+                        <p class="font-outfit fw-light text-muted mb-5 text-sm pe-md-4 lh-lg">Temukan tradisi ritmis dari para penenun Tenun. Cuplikan dokumenter terbaru kami mengikuti Ibu Ralis di desanya, melestarikan teknik pewarnaan berusia 400 tahun menggunakan akar dan buah liar lokal.</p>
+                     </div>
+                 </div>
+                 <div class="col-lg-6 order-1 order-lg-2">
+                     <div class="position-relative h-100 p-4 pb-0 pe-0">
+                         <div class="decorative-border position-absolute bg-light-pink" style="top: 0; bottom: 15px; left: 15px; right: 0; z-index: 0;"></div>
+                         <img src="images/weaver.png" alt="Penenun" class="img-fluid w-100 position-relative z-1 object-fit-cover shadow-sm" style="min-height: 600px; height: 100%;">
+                     </div>
+                 </div>
+             </div>
+        </div>
+    </section>
+
+    
+    <section class="py-5 bg-lighter-cream">
+        <div class="container-fluid px-4 px-lg-5 py-lg-5">
+            <div class="mb-5 text-center text-lg-start">
+                <h2 class="display-5 font-playfair mb-2">Pameran Mendatang</h2>
+                <p class="text-muted font-outfit text-sm">Rasakan warisan budaya secara langsung di galeri mitra kami.</p>
+            </div>
+
+            <div class="row g-4">
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="exhibition-card bg-white p-3 border-0 h-100 d-flex flex-column rounded-0">
+                        <img src="images/perak_kotagede.png" alt="Perajin Perak" class="img-fluid mb-4 w-100 object-fit-cover lightbox-trigger" data-bs-toggle="modal" data-bs-target="#lightboxPerakKotagede" style="height: 280px;">
+                        <p class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Jakarta | 12 Okt - 05 Nov</p>
+                        <h3 class="h4 font-playfair mb-3">Perajin Perak Kota Gede</h3>
+                        <p class="font-outfit text-muted fw-light mb-4 flex-grow-1 text-sm lh-lg">Sebuah retrospektif komprehensif tentang evolusi kerajinan perak dari era Mataram...</p>
+                        <div class="border-top pt-3 mt-auto">
+                            <a href="#" class="text-decoration-none text-uppercase small-text text-brown font-outfit tracking-wide fw-semibold hover-effect" data-bs-toggle="modal" data-bs-target="#lightboxPerakKotagede">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="exhibition-card bg-white p-3 border-0 h-100 d-flex flex-column rounded-0">
+                        <img src="images/topeng_bali.png" alt="Topeng Bali" class="img-fluid mb-4 w-100 object-fit-cover lightbox-trigger" data-bs-toggle="modal" data-bs-target="#lightboxTopengBali" style="height: 280px;">
+                        <p class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Bali | 01 Des - 15 Jan</p>
+                        <h3 class="h4 font-playfair mb-3">Menyingkap yang Sakral</h3>
+                        <p class="font-outfit text-muted fw-light mb-4 flex-grow-1 text-sm lh-lg">Menjelajahi makna ritual dan seni di balik Topeng legendaris Bali...</p>
+                        <div class="border-top pt-3 mt-auto">
+                            <a href="#" class="text-decoration-none text-uppercase small-text text-brown font-outfit tracking-wide fw-semibold hover-effect" data-bs-toggle="modal" data-bs-target="#lightboxTopengBali">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="exhibition-card bg-white p-3 border-0 h-100 d-flex flex-column rounded-0">
+                        <img src="images/bahasa_daerah.png" alt="Aksara Jawa" class="img-fluid mb-4 w-100 object-fit-cover lightbox-trigger" data-bs-toggle="modal" data-bs-target="#lightboxGemaAksara" style="height: 280px;">
+                        <p class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Online | Selamanya</p>
+                        <h3 class="h4 font-playfair mb-3">Gema Aksara</h3>
+                        <p class="font-outfit text-muted fw-light mb-4 flex-grow-1 text-sm lh-lg">Eksplorasi digital pertama Aksara Jawa yang diterjemahkan ke dalam abstrak modern...</p>
+                        <div class="border-top pt-3 mt-auto">
+                            <a href="#" class="text-decoration-none text-uppercase small-text text-brown font-outfit tracking-wide fw-semibold hover-effect" data-bs-toggle="modal" data-bs-target="#lightboxGemaAksara">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="bg-footer-gray py-5 border-top border-light">
+        <div class="container-fluid px-4 px-lg-5 pt-lg-3">
+            <div class="row gx-5 gy-4">
+                <div class="col-lg-4">
+                    <h4 class="font-playfair fs-4 mb-3 text-dark">PikSeni</h4>
+                    <p class="font-outfit text-muted small pe-lg-5">© 2026 PikSeni. Melestarikan untaian sejarah kita bersama.</p>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="text-uppercase small-text tracking-wide mb-3 font-outfit fw-semibold text-dark">Jelajahi</h5>
+                    <ul class="list-unstyled font-outfit small">
+                        <li class="mb-3"><a href="#" class="text-decoration-none text-muted hover-effect-text">Arsip</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted hover-effect-text">Portal Kontributor</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="text-uppercase small-text tracking-wide mb-3 font-outfit fw-semibold text-dark">Legal</h5>
+                    <ul class="list-unstyled font-outfit small">
+                        <li class="mb-3"><a href="#" class="text-decoration-none text-muted hover-effect-text">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted hover-effect-text">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4 d-flex justify-content-lg-end align-items-start gap-4 pt-2">
+                    <a href="#" class="text-muted hover-effect-text"><i class="bi bi-globe fs-5"></i></a>
+                    <a href="#" class="text-muted hover-effect-text"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-muted hover-effect-text"><i class="bi bi-share fs-5"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    
+    <div class="modal fade info-bootstrap-modal" id="lightboxPerakKotagede" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-0 bg-white">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0 px-4 pb-4">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <img src="images/perak_kotagede.png" class="img-fluid w-100 object-fit-cover lightbox-trigger" style="height: 350px;" alt="Perajin Perak Kota Gede">
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-center">
+                            <span class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Jakarta | 12 Okt - 05 Nov</span>
+                            <h3 class="h3 font-playfair mb-3">Perajin Perak Kota Gede</h3>
+                            <p class="font-outfit text-muted fw-light text-sm lh-lg mb-0">
+                                Pameran ini menghadirkan retrospektif komprehensif tentang evolusi kerajinan perak di Kotagede, Yogyakarta, yang telah bertahan sejak era Kesultanan Mataram Islam pada abad ke-16. Pengunjung akan diajak melihat koleksi mahakarya tatah perak kuno, memahami teknik ukiran tradisional filigri yang sangat rumit, serta menyaksikan kisah dedikasi para empu perajin yang melestarikan warisan leluhur ini melintasi berbagai zaman.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade info-bootstrap-modal" id="lightboxTopengBali" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-0 bg-white">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0 px-4 pb-4">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <img src="images/topeng_bali.png" class="img-fluid w-100 object-fit-cover lightbox-trigger" style="height: 350px;" alt="Topeng Bali">
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-center">
+                            <span class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Bali | 01 Des - 15 Jan</span>
+                            <h3 class="h3 font-playfair mb-3">Menyingkap yang Sakral</h3>
+                            <p class="font-outfit text-muted fw-light text-sm lh-lg mb-0">
+                                Pameran ini mengajak kita menjelajahi dimensi ritual dan artistik di balik pembuatan topeng tradisional Bali. Topeng bukan sekadar penutup wajah, melainkan media penghubung spiritual yang sarat akan makna simbolis dan nilai magis dalam pertunjukan tari sakral seperti Barong dan Calonarang. Temukan proses pemilihan kayu yang disucikan, ritual pemberkatan, hingga keindahan pahatan para seniman topeng Bali yang legendaris.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade info-bootstrap-modal" id="lightboxGemaAksara" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-0 bg-white">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0 px-4 pb-4">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <img src="images/bahasa_daerah.png" class="img-fluid w-100 object-fit-cover lightbox-trigger" style="height: 350px;" alt="Gema Aksara">
+                        </div>
+                        <div class="col-md-6 d-flex flex-column justify-content-center">
+                            <span class="text-uppercase small-text tracking-wide text-brown mb-2 font-outfit fw-semibold">Online | Selamanya</span>
+                            <h3 class="h3 font-playfair mb-3">Gema Aksara</h3>
+                            <p class="font-outfit text-muted fw-light text-sm lh-lg mb-0">
+                                Gema Aksara merupakan pameran virtual interaktif yang menjembatani warisan tulisan kuno dengan seni kontemporer digital. Melalui visualisasi modern, aksara Jawa tidak hanya ditampilkan sebagai alat komunikasi masa lampau, melainkan juga sebagai bentuk seni kaligrafi abstrak yang indah. Pengunjung dapat mengeksplorasi makna filosofis di balik setiap karakter Ha-Na-Ca-Ra-Ka serta berinteraksi secara digital dengan proyeksi seni cahaya yang dinamis.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
